@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# VS Code settings (if using)
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Python virtualenvs and pip metadata
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Matplotlib cache
+.matplotlib/
+
+# Spyder IDE settings
+.spyderproject
+.spyproject
+
+# Data files
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.h5
+*.feather
+*.parquet
+
+# Output files
+*.log
+*.out
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+
+# Model artifacts
+*.pkl
+*.joblib
+*.sav
+
+# Test / scratch files
+*.tmp
+*.bak
+*.swp
+
+# GitHub-related
+*.zip
+*.tar.gz
+
+# If you're using Hugging Face datasets or models
+cache/
+hf_cache/
+datasets_cache/
+transformers_cache/
